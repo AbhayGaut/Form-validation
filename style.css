@@ -17,7 +17,7 @@ h1{
     align-items: center;
 }
 
-#myForm{
+.form-container{
     width: 100vw;
     padding: 2vh 10vh;
 }
