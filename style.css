@@ -8,6 +8,14 @@ body{
     width: 100vw;
 }
 
+h1{
+    width: 100vw;
+    height: 10vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
 #myForm{
     width: 100vw;
     padding: 2vh 10vh;
